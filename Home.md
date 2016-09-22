@@ -47,4 +47,11 @@ Mac 测试可用，Windows 尚未测试
 6. 本地开发目录：选择一个目录
 7. 点击「添加项目」
 
-#### 注意如果运行后，网络资源请求出错，请关闭代理！或者是版本不对。
+### 可能遇到的问题
+
+1. 注意如果运行后，网络资源请求出错，请关闭代理！或者是版本不对。
+
+2. 扫码无法登录问题 `please bind your wechat account to the appid first`
+
+先用老版本的登录，然后再用新版的登录，老版本去官网下载 https://mp.weixin.qq.com/wiki/10/e5f772f4521da17fa0d7304f68b97d7e.html
+
