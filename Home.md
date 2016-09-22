@@ -1,20 +1,10 @@
-## webApp-demo
-
-微信小程序 demo / 开发工具 / 文档资源
+## 微信小程序 demo / 开发工具 / 文档资源
 
 资源是 [v2ex](https://www.v2ex.com/t/308015#reply60) 群里小伙伴贡献的。
 
-### 方便所有用户都能更新, 后续资源全部更新到 [wiki](https://github.com/xwartz/wechatApp-demo/wiki)
+### Demo 下载
 
-
-#### 注意如果运行后，网络资源请求出错，请关闭代理！或者是版本不对。
-
-----
-
-
-### Demo
-
-Demo 下载链接: https://pan.baidu.com/s/1mi4iwZY 密码: 1zpu
+https://pan.baidu.com/s/1mi4iwZY 密码: 1zpu
 
 ### 开发文档
 
@@ -45,6 +35,7 @@ Mac 测试可用，Windows 尚未测试
 6. 再次运行『微信Web开发者工具』
 7. 打开刚刚创建的项目
 8. Good luck
+
 
 ### 运行 Demo
 
