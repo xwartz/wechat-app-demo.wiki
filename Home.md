@@ -6,9 +6,11 @@
 
 https://pan.baidu.com/s/1mi4iwZY 密码: 1zpu
 
-### 开发文档
+### 文档
 
-http://notedown.cn/weixin/component/
+官方文档：https://mp.weixin.qq.com/debug/wxadoc/dev/?t=1474643026176
+
+其他文档：http://notedown.cn/weixin/component/
 
 ### 开发工具下载：
 
